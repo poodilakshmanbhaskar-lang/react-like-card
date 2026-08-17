@@ -1,0 +1,26 @@
+.app-shell {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 60px 24px 80px;
+}
+
+.app-header {
+  margin-bottom: 32px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.app-header p {
+  color: var(--text-dim);
+}
+
+.card-grid {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
